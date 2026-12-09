@@ -1,160 +1,71 @@
 {
-  "version": "1.17.0",
-  "build": 27,
-  "date": "2026-11-16",
+  "version": "1.17.1",
+  "build": 28,
+  "date": "2026-12-09",
   "notes": {
-    "new": {
-      "en": [
-        "Journal: under the name of a meter its description is now shown, for example the personal account number. If the serial number is set, it follows",
-        "Journal and the list of services: every service now has a line with the provider, the calculation method and the tariff. The description you wrote yourself is on the line below",
-        "\"Analytics → Summary by address\": in \"From month\" you can now choose \"Last month of the journal\". The summary then shows a single, the newest month and moves to the next one by itself when it appears",
-        "Tariff chart: the \"Combined history\" switch has appeared, as in the consumption chart — the old and the new meter are shown as one line after a replacement",
-        "\"Combined history\" in the consumption and tariff charts is now on from the start",
-        "\"Specify the replaced meter…\" now also offers meters from the archive — so the whole old history gets into the charts",
-        "\"About\": a story about the version for computers with Windows and Linux"
-      ],
-      "ru": [
-        "Журнал: под названием счётчика теперь показано его описание, например номер лицевого счёта. Если указан заводской номер, он идёт следом",
-        "Журнал и список услуг: у каждой услуги появилась строка с поставщиком, способом расчёта и тарифом. Описание, которое вы написали сами, стоит строкой ниже",
-        "«Аналитика → Сводка по адресам»: в «С месяца» можно выбрать «Последний месяц журнала». Тогда сводка показывает один, самый новый месяц и сама переходит на следующий, когда он появится",
-        "График тарифов: появился переключатель «Объединённая история», как в графике расхода, — старый и новый счётчик после замены видны одной линией",
-        "«Объединённая история» в графиках расхода и тарифов теперь включена сразу",
-        "«Указать заменённый счётчик…» теперь предлагает и счётчики из архива — так в графики попадает вся старая история",
-        "«О приложении»: рассказ о версии для компьютера с Windows и Linux"
-      ],
-      "uk": [
-        "Журнал: під назвою лічильника тепер показано його опис, наприклад номер особового рахунку. Якщо вказано заводський номер, він іде слідом",
-        "Журнал і список послуг: у кожної послуги з'явився рядок із постачальником, способом розрахунку й тарифом. Опис, який ви написали самі, стоїть рядком нижче",
-        "«Аналітика → Зведення за адресами»: у «З місяця» можна вибрати «Останній місяць журналу». Тоді зведення показує один, найновіший місяць і сам переходить на наступний, коли він з'явиться",
-        "Графік тарифів: з'явився перемикач «Об'єднана історія», як у графіку витрати, — старий і новий лічильник після заміни видно однією лінією",
-        "«Об'єднана історія» у графіках витрати й тарифів тепер увімкнена одразу",
-        "«Вказати замінений лічильник…» тепер пропонує й лічильники з архіву — так у графіки потрапляє вся стара історія",
-        "«Про застосунок»: розповідь про версію для комп'ютера з Windows і Linux"
-      ],
-      "ro": [
-        "Jurnal: sub numele contorului apare acum descrierea lui, de exemplu numărul contului personal. Dacă e indicat numărul de serie, acesta urmează după ea",
-        "Jurnalul și lista serviciilor: fiecare serviciu are acum un rând cu furnizorul, modul de calcul și tariful. Descrierea scrisă de dumneavoastră e pe rândul de dedesubt",
-        "„Analiză → Rezumat pe adrese”: la „Din luna” se poate alege acum „Ultima lună din jurnal”. Rezumatul arată atunci o singură lună, cea mai nouă, și trece singur la următoarea când aceasta apare",
-        "Graficul tarifelor: a apărut comutatorul „Istoric combinat”, ca la graficul consumului — contorul vechi și cel nou după înlocuire se văd ca o singură linie",
-        "„Istoric combinat” în graficele consumului și tarifelor e acum pornit de la început",
-        "„Indicați contorul înlocuit…” propune acum și contoare din arhivă — astfel tot istoricul vechi ajunge în grafice",
-        "„Despre aplicație”: o prezentare a versiunii pentru calculator cu Windows și Linux"
-      ],
-      "be": [
-        "Журнал: пад назвай лічыльніка цяпер паказана яго апісанне, напрыклад нумар асабовага рахунку. Калі пазначаны завадскі нумар, ён ідзе следам",
-        "Журнал і спіс паслуг: у кожнай паслугі з'явіўся радок з пастаўшчыком, спосабам разліку і тарыфам. Апісанне, якое вы напісалі самі, стаіць радком ніжэй",
-        "«Аналітыка → Зводка па адрасах»: у «З месяца» можна выбраць «Апошні месяц журнала». Тады зводка паказвае адзін, самы новы месяц і сама пераходзіць на наступны, калі ён з'явіцца",
-        "Графік тарыфаў: з'явіўся пераключальнік «Аб'яднаная гісторыя», як у графіку расходу, — стары і новы лічыльнік пасля замены відаць адной лініяй",
-        "«Аб'яднаная гісторыя» ў графіках расходу і тарыфаў цяпер уключана адразу",
-        "«Пазначыць заменены лічыльнік…» цяпер прапануе і лічыльнікі з архіва — так у графікі трапляе ўся старая гісторыя",
-        "«Пра праграму»: аповед пра версію для камп'ютара з Windows і Linux"
-      ],
-      "kk": [
-        "Журнал: есептегіштің атауының астында енді оның сипаттамасы көрсетіледі, мысалы, дербес шот нөмірі. Зауыттық нөмірі көрсетілсе, ол артынан келеді",
-        "Журнал және қызметтер тізімі: әр қызметте жеткізуші, есептеу тәсілі және тариф жазылған жол пайда болды. Өзіңіз жазған сипаттама бір жол төменде тұрады",
-        "«Талдау → Мекенжайлар бойынша жиынтық»: «Бастапқы ай» ішінде енді «Журналдың соңғы айы» таңдауға болады. Сонда жиынтық бір ғана, ең жаңа айды көрсетеді және жаңа ай пайда болғанда соған өзі ауысады",
-        "Тарифтер графигі: шығын графигіндегідей «Біріктірілген тарих» қосқышы пайда болды — ауыстырудан кейін ескі және жаңа есептегіш бір сызықпен көрінеді",
-        "Шығын және тарифтер графиктерінде «Біріктірілген тарих» енді бірден қосулы",
-        "«Ауыстырылған есептегішті көрсету…» енді мұрағаттағы есептегіштерді де ұсынады — осылайша бүкіл ескі тарих графиктерге түседі",
-        "«Қолданба туралы»: Windows және Linux жүйелі компьютерге арналған нұсқа туралы"
-      ],
-      "ky": [
-        "Журнал: эсептегичтин аталышынын астында эми анын сыпаттамасы көрсөтүлөт, мисалы, жеке эсептин номери. Заводдук номери көрсөтүлсө, ал андан кийин турат",
-        "Журнал жана кызматтардын тизмеси: ар бир кызматта жеткирүүчү, эсептөө ыкмасы жана тариф жазылган сап пайда болду. Өзүңүз жазган сыпаттама бир сап төмөн турат",
-        "«Талдоо → Даректер боюнча жыйынтык»: «Айдан» ичинен эми «Журналдын акыркы айы» тандоого болот. Анда жыйынтык бир гана, эң жаңы айды көрсөтөт жана жаңы ай пайда болгондо ага өзү өтөт",
-        "Тарифтер графиги: керектөө графигиндегидей «Бириктирилген тарых» которгучу пайда болду — алмаштыруудан кийин эски жана жаңы эсептегич бир сызык менен көрүнөт",
-        "Керектөө жана тарифтер графиктеринде «Бириктирилген тарых» эми дароо күйгүзүлгөн",
-        "«Алмаштырылган эсептегичти көрсөтүү…» эми архивдеги эсептегичтерди да сунуштайт — ошентип бүт эски тарых графиктерге түшөт",
-        "«Колдонмо жөнүндө»: Windows жана Linux системалуу компьютер үчүн версия тууралуу"
-      ],
-      "az": [
-        "Jurnal: sayğacın adının altında indi onun təsviri göstərilir, məsələn, şəxsi hesab nömrəsi. Zavod nömrəsi göstərilibsə, o, ardınca gəlir",
-        "Jurnal və xidmətlər siyahısı: hər xidmətdə təchizatçı, hesablama üsulu və tarif yazılmış sətir əlavə olundu. Özünüzün yazdığınız təsvir bir sətir aşağıda durur",
-        "«Analitika → Ünvanlar üzrə xülasə»: «Aydan» bölməsində indi «Jurnalın son ayı» seçmək olar. Onda xülasə yalnız bir, ən yeni ayı göstərir və yeni ay yarananda özü ona keçir",
-        "Tariflər qrafiki: sərfiyyat qrafikində olduğu kimi «Birləşdirilmiş tarixçə» açarı əlavə olundu — dəyişdirmədən sonra köhnə və yeni sayğac bir xətt kimi görünür",
-        "Sərfiyyat və tariflər qrafiklərində «Birləşdirilmiş tarixçə» indi əvvəldən açıqdır",
-        "«Dəyişdirilmiş sayğacı göstər…» indi arxivdəki sayğacları da təklif edir — beləliklə bütün köhnə tarixçə qrafiklərə düşür",
-        "«Tətbiq haqqında»: Windows və Linux əməliyyat sistemli kompüter üçün versiya haqqında məlumat"
-      ],
-      "uz": [
-        "Jurnal: hisoblagich nomi ostida endi uning tavsifi koʻrsatiladi, masalan, shaxsiy hisob raqami. Zavod raqami koʻrsatilgan boʻlsa, u ketidan keladi",
-        "Jurnal va xizmatlar roʻyxati: har bir xizmatda yetkazib beruvchi, hisoblash usuli va tarif yozilgan qator paydo boʻldi. Oʻzingiz yozgan tavsif bir qator pastda turadi",
-        "«Tahlil → Manzillar boʻyicha xulosa»: «Oydan» boʻlimida endi «Jurnalning oxirgi oyi»ni tanlash mumkin. Shunda xulosa bitta, eng yangi oyni koʻrsatadi va yangi oy paydo boʻlganda unga oʻzi oʻtadi",
-        "Tariflar grafigi: sarf grafigidagidek «Birlashtirilgan tarix» almashtirgichi paydo boʻldi — almashtirishdan keyin eski va yangi hisoblagich bitta chiziq boʻlib koʻrinadi",
-        "Sarf va tariflar grafiklarida «Birlashtirilgan tarix» endi boshidanoq yoqilgan",
-        "«Almashtirilgan hisoblagichni koʻrsatish…» endi arxivdagi hisoblagichlarni ham taklif qiladi — shu tariqa butun eski tarix grafiklarga tushadi",
-        "«Ilova haqida»: Windows va Linux tizimli kompyuter uchun versiya haqida"
-      ],
-      "hy": [
-        "Մատյան՝ հաշվիչի անվան տակ այժմ երևում է նրա նկարագրությունը, օրինակ՝ անձնական հաշվի համարը։ Եթե գործարանային համարը նշված է, այն հաջորդում է դրան",
-        "Մատյան և ծառայությունների ցանկ՝ յուրաքանչյուր ծառայության մոտ հայտնվել է տող մատակարարով, հաշվարկի եղանակով և սակագնով։ Ձեր գրած նկարագրությունը մեկ տող ներքևում է",
-        "«Վերլուծություն → Ամփոփում ըստ հասցեների»՝ «Սկզբի ամիս»-ում այժմ կարելի է ընտրել «Մատյանի վերջին ամիսը»։ Այդ դեպքում ամփոփումը ցույց է տալիս մեկ՝ ամենանոր ամիսը և ինքն անցնում է հաջորդին, երբ այն հայտնվի",
-        "Սակագների գրաֆիկ՝ հայտնվել է «Միավորված պատմություն» փոխանջատիչը, ինչպես սպառման գրաֆիկում, — փոխարինումից հետո հին և նոր հաշվիչները երևում են մեկ գծով",
-        "«Միավորված պատմությունը» սպառման և սակագների գրաֆիկներում այժմ միացված է սկզբից",
-        "«Նշել փոխարինված հաշվիչը…»-ն այժմ առաջարկում է նաև արխիվի հաշվիչները — այդպես ամբողջ հին պատմությունը հայտնվում է գրաֆիկներում",
-        "«Հավելվածի մասին»՝ պատմություն Windows և Linux համակարգով համակարգչի տարբերակի մասին"
-      ],
-      "ka": [
-        "ჟურნალი: მრიცხველის სახელის ქვემოთ ახლა ჩანს მისი აღწერა, მაგალითად, პირადი ანგარიშის ნომერი. თუ ქარხნული ნომერია მითითებული, ის მას მოსდევს",
-        "ჟურნალი და მომსახურებების სია: ყველა მომსახურებას გაუჩნდა ხაზი მომწოდებლით, გაანგარიშების წესითა და ტარიფით. თქვენ მიერ დაწერილი აღწერა ერთი ხაზით ქვემოთაა",
-        "„ანალიტიკა → შეჯამება მისამართების მიხედვით“: „თვიდან“-ში ახლა შეიძლება აირჩიოთ „ჟურნალის ბოლო თვე“. მაშინ შეჯამება აჩვენებს ერთ, უახლეს თვეს და ახალი თვის გაჩენისას თავად გადადის მასზე",
-        "ტარიფების გრაფიკი: გაჩნდა გადამრთველი „გაერთიანებული ისტორია“, როგორც მოხმარების გრაფიკში, — შეცვლის შემდეგ ძველი და ახალი მრიცხველი ერთ ხაზად ჩანს",
-        "„გაერთიანებული ისტორია“ მოხმარებისა და ტარიფების გრაფიკებში ახლა თავიდანვე ჩართულია",
-        "„შეცვლილი მრიცხველის მითითება…“ ახლა არქივის მრიცხველებსაც გთავაზობთ — ასე მთელი ძველი ისტორია გრაფიკებში ხვდება",
-        "„აპლიკაციის შესახებ“: მოთხრობა Windows-ისა და Linux-ის მქონე კომპიუტერის ვერსიაზე"
-      ]
-    },
+    "new": {},
     "fix": {
       "en": [
-        "On a computer: after marking a bill \"Paid\" on the \"Bills\" tab the journal no longer jumps to the beginning or switches to another tab",
-        "On a computer: an open meter card no longer collapses after a reading is saved"
+        "Backup: the false \"Could not save the copy\" message no longer appears when the copy actually reached the cloud. The old error message disappears after the next successful copy",
+        "The message about a failed copy now names the reason: no connection, no access or no space",
+        "The automatic copy to the cloud now waits until the internet is available"
       ],
       "ru": [
-        "На компьютере: после отметки «Оплачено» на вкладке «Счета» журнал больше не перескакивает в начало и не уходит на другую вкладку",
-        "На компьютере: открытая карточка счётчика больше не сворачивается после сохранения показания"
+        "Резервная копия: больше нет ложного сообщения «Не удалось сохранить копию», если копия на самом деле дошла до облака. Старое сообщение об ошибке исчезает после следующей удачной копии",
+        "В сообщении о неудачной копии теперь указана причина: нет связи, нет доступа или нет места",
+        "Автоматическая копия в облако теперь ждёт, пока появится интернет"
       ],
       "uk": [
-        "На комп'ютері: після позначки «Сплачено» на вкладці «Рахунки» журнал більше не перескакує на початок і не переходить на іншу вкладку",
-        "На комп'ютері: відкрита картка лічильника більше не згортається після збереження показника"
+        "Резервна копія: більше немає хибного повідомлення «Не вдалося зберегти копію», якщо копія насправді дійшла до хмари. Старе повідомлення про помилку зникає після наступної вдалої копії",
+        "У повідомленні про невдалу копію тепер указано причину: немає зв'язку, немає доступу або немає місця",
+        "Автоматична копія в хмару тепер чекає, поки з'явиться інтернет"
       ],
       "ro": [
-        "Pe calculator: după marcarea unei facturi „Plătit” în fila „Facturi”, jurnalul nu mai sare la început și nu mai trece pe altă filă",
-        "Pe calculator: fișa deschisă a unui contor nu se mai închide după salvarea indicației"
+        "Copia de rezervă: mesajul fals „Copia nu a putut fi salvată” nu mai apare când copia a ajuns de fapt în cloud. Vechiul mesaj de eroare dispare după următoarea copie reușită",
+        "Mesajul despre o copie eșuată arată acum motivul: lipsă de conexiune, lipsă de acces sau lipsă de spațiu",
+        "Copia automată în cloud așteaptă acum până apare internetul"
       ],
       "be": [
-        "На камп'ютары: пасля адзнакі «Аплачана» на ўкладцы «Рахункі» журнал больш не пераскоквае ў пачатак і не пераходзіць на іншую ўкладку",
-        "На камп'ютары: адкрытая картка лічыльніка больш не згортваецца пасля захавання паказання"
+        "Рэзервовая копія: больш няма ілжывага паведамлення «Не ўдалося захаваць копію», калі копія насамрэч дайшла да воблака. Старое паведамленне пра памылку знікае пасля наступнай удалай копіі",
+        "У паведамленні пра няўдалую копію цяпер пазначана прычына: няма сувязі, няма доступу або няма месца",
+        "Аўтаматычная копія ў воблака цяпер чакае, пакуль з'явіцца інтэрнэт"
       ],
       "kk": [
-        "Компьютерде: «Шоттар» қойындысында «Төленді» деп белгілегеннен кейін журнал енді басына секірмейді және басқа қойындыға ауыспайды",
-        "Компьютерде: есептегіштің ашық карточкасы көрсеткішті сақтағаннан кейін енді жабылмайды"
+        "Сақтық көшірме: көшірме шын мәнінде бұлтқа жеткенде «Көшірмені сақтау мүмкін болмады» деген жалған хабар енді шықпайды. Ескі қате туралы хабар келесі сәтті көшірмеден кейін жоғалады",
+        "Сәтсіз көшірме туралы хабарда енді себебі жазылады: байланыс жоқ, рұқсат жоқ немесе орын жоқ",
+        "Бұлтқа автоматты көшірме енді интернет пайда болғанша күтеді"
       ],
       "ky": [
-        "Компьютерде: «Эсептер» өтмөгүндө «Төлөндү» деп белгилегенден кийин журнал эми башына секирбейт жана башка өтмөккө өтпөйт",
-        "Компьютерде: эсептегичтин ачык карточкасы көрсөткүчтү сактагандан кийин эми жабылбайт"
+        "Камдык көчүрмө: көчүрмө чындыгында булутка жеткенде «Көчүрмөнү сактоо мүмкүн болгон жок» деген жалган билдирүү эми чыкпайт. Эски ката тууралуу билдирүү кийинки ийгиликтүү көчүрмөдөн кийин жоголот",
+        "Ийгиликсиз көчүрмө тууралуу билдирүүдө эми себеби жазылат: байланыш жок, уруксат жок же орун жок",
+        "Булутка автоматтык көчүрмө эми интернет пайда болгонго чейин күтөт"
       ],
       "az": [
-        "Kompüterdə: «Hesablar» bölməsində «Ödənilib» qeyd edildikdən sonra jurnal artıq əvvələ sıçramır və başqa bölməyə keçmir",
-        "Kompüterdə: sayğacın açıq kartı göstərici saxlanıldıqdan sonra artıq bağlanmır"
+        "Ehtiyat nüsxə: nüsxə əslində buluda çatdıqda «Nüsxəni saxlamaq alınmadı» kimi yanlış mesaj artıq görünmür. Köhnə xəta mesajı növbəti uğurlu nüsxədən sonra yox olur",
+        "Uğursuz nüsxə barədə mesajda indi səbəb göstərilir: əlaqə yoxdur, giriş yoxdur və ya yer yoxdur",
+        "Buluda avtomatik nüsxə indi internet görünənə qədər gözləyir"
       ],
       "uz": [
-        "Kompyuterda: «Hisoblar» varagʻida «Toʻlandi» deb belgilangandan keyin jurnal endi boshiga sakramaydi va boshqa varaqqa oʻtmaydi",
-        "Kompyuterda: hisoblagichning ochiq kartochkasi koʻrsatkich saqlangandan keyin endi yopilmaydi"
+        "Zaxira nusxa: nusxa aslida bulutga yetib borganda «Nusxani saqlab boʻlmadi» degan notoʻgʻri xabar endi chiqmaydi. Eski xato haqidagi xabar keyingi muvaffaqiyatli nusxadan soʻng yoʻqoladi",
+        "Muvaffaqiyatsiz nusxa haqidagi xabarda endi sababi yoziladi: aloqa yoʻq, ruxsat yoʻq yoki joy yoʻq",
+        "Bulutga avtomatik nusxa endi internet paydo boʻlguncha kutadi"
       ],
       "hy": [
-        "Համակարգչում՝ «Հաշիվներ» ներդիրում «Վճարված» նշելուց հետո մատյանն այլևս չի ցատկում սկիզբ և չի անցնում այլ ներդիր",
-        "Համակարգչում՝ հաշվիչի բաց քարտն այլևս չի փակվում ցուցմունքը պահպանելուց հետո"
+        "Պահուստային պատճեն՝ «Չհաջողվեց պահպանել պատճենը» կեղծ հաղորդագրությունն այլևս չի հայտնվում, երբ պատճենն իրականում հասել է ամպ։ Սխալի մասին հին հաղորդագրությունն անհետանում է հաջորդ հաջող պատճենից հետո",
+        "Չհաջողված պատճենի մասին հաղորդագրությունում այժմ նշված է պատճառը՝ կապ չկա, մուտք չկա կամ տեղ չկա",
+        "Ամպ ավտոմատ պատճենումն այժմ սպասում է, մինչև ինտերնետը հայտնվի"
       ],
       "ka": [
-        "კომპიუტერზე: ჩანართზე „ანგარიშები“ „გადახდილის“ მონიშვნის შემდეგ ჟურნალი აღარ ხტება დასაწყისში და აღარ გადადის სხვა ჩანართზე",
-        "კომპიუტერზე: მრიცხველის გახსნილი ბარათი ჩვენების შენახვის შემდეგ აღარ იხურება"
+        "სარეზერვო ასლი: ცრუ შეტყობინება «ასლის შენახვა ვერ მოხერხდა» აღარ ჩნდება, როცა ასლი სინამდვილეში ღრუბელს მიაღწია. შეცდომის ძველი შეტყობინება ქრება შემდეგი წარმატებული ასლის შემდეგ",
+        "წარუმატებელი ასლის შესახებ შეტყობინებაში ახლა მითითებულია მიზეზი: კავშირი არ არის, წვდომა არ არის ან ადგილი არ არის",
+        "ღრუბელში ავტომატური ასლი ახლა ელოდება, სანამ ინტერნეტი გამოჩნდება"
       ]
     }
   },
-  "file": "kommeter-v1_17_0.apk",
-  "size": 169337969,
-  "sha256": "a78ed4c8fc85ae5ed1fafb73d34d1b6c90765f6abbea8c4a229520f7d2f0c711",
+  "file": "kommeter-v1_17_1.apk",
+  "size": 169845825,
+  "sha256": "106f06ab50f3acf7492cff3e67b425b639613edad28cdea54d071f91bb8054c2",
   "urls": [
-    "https://github.com/foleksapps/kommeter-releases/releases/download/v1.17.0%2B27/kommeter-v1_17_0.apk"
+    "https://github.com/foleksapps/kommeter-releases/releases/download/v1.17.1%2B28/kommeter-v1_17_1.apk"
   ]
 }
